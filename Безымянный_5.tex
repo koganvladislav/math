@@ -1,0 +1,107 @@
+%% Created by Maple 2024.1, Mac OS X
+%% Source Worksheet: Безымянный_5
+%% Generated: Mon Sep 23 00:23:14 MSK 2024
+\documentclass{article}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{mathtools}
+\usepackage{maple}
+\usepackage[utf8]{inputenc}
+\usepackage[svgnames]{xcolor}
+\usepackage{amsmath}
+\usepackage{breqn}
+\usepackage{textcomp}
+\begin{document}
+\lstset{basicstyle=\ttfamily,breaklines=true,columns=flexible}
+\pagestyle{empty}
+\DefineParaStyle{Maple Bullet Item}
+\DefineParaStyle{Maple Heading 1}
+\DefineParaStyle{Maple Warning}
+\DefineParaStyle{Maple Heading 4}
+\DefineParaStyle{Maple Heading 2}
+\DefineParaStyle{Maple Heading 3}
+\DefineParaStyle{Maple Dash Item}
+\DefineParaStyle{Maple Error}
+\DefineParaStyle{Maple Title}
+\DefineParaStyle{Maple Ordered List 1}
+\DefineParaStyle{Maple Text Output}
+\DefineParaStyle{Maple Ordered List 2}
+\DefineParaStyle{Maple Ordered List 3}
+\DefineParaStyle{Maple Normal}
+\DefineParaStyle{Maple Ordered List 4}
+\DefineParaStyle{Maple Ordered List 5}
+\DefineCharStyle{Maple 2D Output}
+\DefineCharStyle{Maple 2D Input}
+\DefineCharStyle{Maple Maple Input}
+\DefineCharStyle{Maple 2D Math}
+\DefineCharStyle{Maple Hyperlink}
+\mapleinput
+{$ \displaystyle \texttt{>\,} \, $}
+
+\begin{Maple Normal}
+{$ \displaystyle \mathit{convert} (\mathit{collect} (\mathit{mtaylor} (a \cdot f (x)+b \cdot f (x -h)+c \cdot f (x -2h)+d \cdot f (x -3h),h =0),f),\mathit{diff}) $}
+\end{Maple Normal}
+% \mapleresult
+\begin{dmath}\label{(1)}
+\left(a +b +c +d \right) f \! \left(x \right)-\left(\frac{d}{d x}f \! \left(x \right)\right) \left(b +2 c +3 d \right) h +\frac{\left(\frac{d^{2}}{d x^{2}}f \! \left(x \right)\right) \left(b +4 c +9 d \right) h^{2}}{2}-\frac{\left(\frac{d^{3}}{d x^{3}}f \! \left(x \right)\right) \left(b +8 c +27 d \right) h^{3}}{6}+\frac{\left(\frac{d^{4}}{d x^{4}}f \! \left(x \right)\right) \left(b +16 c +81 d \right) h^{4}}{24}-\frac{\left(\frac{d^{5}}{d x^{5}}f \! \left(x \right)\right) \left(b +32 c +243 d \right) h^{5}}{120}
+\end{dmath}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+{$ \displaystyle \mathit{solve} ({\{a +b +c +d =0,b +2c +3d =0,(b +4 c +9 d) h^{2}=2,(b +8 c +27d)=0\}}) $}
+\end{Maple Normal}
+% \mapleresult
+\begin{dmath}\label{(2)}
+\left\{a  \hiderel{=} \frac{2}{h^{2}},b  \hiderel{=} -\frac{5}{h^{2}},c  \hiderel{=} \frac{4}{h^{2}},d  \hiderel{=} -\frac{1}{h^{2}},h  \hiderel{=} h \right\}
+\end{dmath}
+\begin{Maple Normal}
+{$ \displaystyle \mathit{eval} (a \cdot f (x)+b \cdot f (x -h)+c \cdot f (x -2h)+d \cdot f (x -3h),\mapleref{(2)}) $}
+\end{Maple Normal}
+% \mapleresult
+\begin{dmath}\label{(3)}
+\frac{2 f \! \left(x \right)}{h^{2}}-\frac{5 f \! \left(x -h \right)}{h^{2}}+\frac{4 f \! \left(x -2 h \right)}{h^{2}}-\frac{f \! \left(x -3 h \right)}{h^{2}}
+\end{dmath}
+\begin{Maple Normal}
+{$ \displaystyle {\underrightarrow{\textrm{series in h}\strut}} $}
+\end{Maple Normal}
+% \mapleresult
+\begin{dmath}\label{(4)}
+\mathrm{D}^{\left(2\right)}\! \left(f \right)\! \left(x \right)-\frac{11}{12} \mathrm{D}^{\left(4\right)}\! \left(f \right)\! \left(x \right) h^{2}+\mathrm{D}^{\left(5\right)}\! \left(f \right)\! \left(x \right) h^{3}+\mathrm{O}\! \left(h^{4}\right)
+\end{dmath}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\begin{Maple Normal}
+
+\end{Maple Normal}
+\end{document}
